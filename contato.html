@@ -280,5 +280,44 @@ document.querySelectorAll('.faq-item').forEach(function (item) {
 })();
 </script>
 <script src="https://dash.dasckup.com/api/widget/cmxl74akb0ggx4mt7nhmbtvr2" async data-cfasync="false"></script>
+<script>
+/* Avalie esta página (avaliações reais via /api/ratings) */
+(function(){
+  var el = document.querySelector('.rate');
+  if(!el) return;
+  var API = '/api/ratings';
+  var slug = location.pathname.replace(/^\/+/,'').replace(/\/+$/,'') || 'home';
+  var starsWrap = el.querySelector('.rate-stars');
+  var stars = [].slice.call(el.querySelectorAll('.rate-star'));
+  var scoreEl = el.querySelector('.rate-score');
+  var msgEl = el.querySelector('.rate-msg');
+  var voter = localStorage.getItem('md_voter');
+  if(!voter){ voter = (window.crypto && crypto.randomUUID) ? crypto.randomUUID() : (String(Date.now())+Math.random().toString(16).slice(2)); localStorage.setItem('md_voter', voter); }
+  var mine = null, locked = false;
+  function paint(n){ stars.forEach(function(s){ s.classList.toggle('on', parseInt(s.dataset.v,10) <= n); }); }
+  function render(data){
+    var avg = data.avg || 0, count = data.count || 0;
+    mine = data.mine || null;
+    paint(mine ? mine : Math.round(avg));
+    if(count > 0){ scoreEl.innerHTML = '<b>'+avg.toFixed(1).replace('.',',')+'</b> \u00b7 '+count+' '+(count===1?'avaliação':'avaliações'); }
+    else { scoreEl.textContent = 'Seja o primeiro a avaliar'; }
+    if(mine){ el.classList.add('voted'); locked = true; msgEl.textContent = 'Você avaliou com '+mine+' '+(mine===1?'estrela':'estrelas')+'. Obrigado!'; msgEl.classList.add('ok'); }
+  }
+  function load(){ fetch(API+'?slug='+encodeURIComponent(slug)+'&voter='+encodeURIComponent(voter)).then(function(r){return r.json();}).then(render).catch(function(){ scoreEl.textContent=''; }); }
+  stars.forEach(function(s){
+    s.addEventListener('mouseenter', function(){ if(!locked) paint(parseInt(s.dataset.v,10)); });
+    s.addEventListener('click', function(){
+      if(locked) return;
+      var v = parseInt(s.dataset.v,10);
+      locked = true; paint(v); msgEl.textContent = 'Enviando…'; msgEl.classList.remove('ok');
+      fetch(API, {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({slug:slug, voter:voter, stars:v})})
+        .then(function(r){ return r.json(); }).then(function(data){ el.classList.add('voted'); render(data); })
+        .catch(function(){ locked=false; msgEl.textContent='Não deu pra enviar. Tente de novo.'; msgEl.classList.remove('ok'); });
+    });
+  });
+  starsWrap.addEventListener('mouseleave', function(){ if(!locked) paint(mine ? mine : 0); });
+  load();
+})();
+</script>
 </body>
 </html>
