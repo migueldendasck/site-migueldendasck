@@ -21,7 +21,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="assets/style.css?v=2" />
+<link rel="stylesheet" href="assets/style.css?v=3" />
 <script>document.documentElement.classList.add('js');</script>
 <script type="application/ld+json">
 {
@@ -241,7 +241,25 @@
   </div>
 </section>
 
-</main>
+  <section class="rate-section">
+    <div class="wrap">
+      <div class="rate" aria-label="Avaliação da página">
+        <div class="rate-top">
+          <strong>Avalie esta página</strong>
+          <div class="rate-stars" role="radiogroup" aria-label="Nota de 1 a 5 estrelas">
+            <button type="button" class="rate-star" data-v="1" aria-label="1 estrela">★</button>
+            <button type="button" class="rate-star" data-v="2" aria-label="2 estrelas">★</button>
+            <button type="button" class="rate-star" data-v="3" aria-label="3 estrelas">★</button>
+            <button type="button" class="rate-star" data-v="4" aria-label="4 estrelas">★</button>
+            <button type="button" class="rate-star" data-v="5" aria-label="5 estrelas">★</button>
+          </div>
+          <span class="rate-score" aria-live="polite"></span>
+        </div>
+        <p class="rate-msg" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+  </main>
 
 <footer>
   <div class="wrap">

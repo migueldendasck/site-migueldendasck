@@ -434,3 +434,5 @@ footer { border-top: 1px solid var(--line); padding: 54px 0 40px; background: va
 .rate-score b { color: var(--ink); font-size: 15px; }
 .rate-msg { margin: 10px 0 0; font-size: 14px; color: var(--muted); min-height: 1.2em; }
 .rate-msg.ok { color: var(--ember); }
+.rate-section { padding: 8px 0 56px; }
+.rate-section .rate { margin: 0; }
