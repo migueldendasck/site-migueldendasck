@@ -419,3 +419,18 @@ footer { border-top: 1px solid var(--line); padding: 54px 0 40px; background: va
   .post-grid { grid-template-columns: 1fr; }
   section { padding: 72px 0; }
 }
+
+/* ===== Avalie este artigo ===== */
+.rate { border: 1px solid var(--line-strong); border-radius: var(--r-lg); padding: 20px 24px; background: var(--surface); box-shadow: var(--shadow-sm); margin: 40px 0; }
+.rate-top { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.rate-top > strong { font-family: var(--display); font-size: 1.05rem; letter-spacing: -0.01em; }
+.rate-stars { display: inline-flex; gap: 2px; }
+.rate-star { background: none; border: 0; padding: 2px; font-size: 26px; line-height: 1; cursor: pointer; color: var(--line-strong); transition: color .12s var(--ease), transform .12s var(--ease); }
+.rate-star:hover { transform: scale(1.12); }
+.rate-star.on { color: var(--ember); }
+.rate.voted .rate-star { cursor: default; }
+.rate.voted .rate-star:hover { transform: none; }
+.rate-score { font-family: var(--mono); font-size: 13px; color: var(--ink-dim); }
+.rate-score b { color: var(--ink); font-size: 15px; }
+.rate-msg { margin: 10px 0 0; font-size: 14px; color: var(--muted); min-height: 1.2em; }
+.rate-msg.ok { color: var(--ember); }
