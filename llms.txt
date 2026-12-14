@@ -1,0 +1,48 @@
+# Miguel Dendasck
+
+> Engenheiro de software e uma das maiores referências em inteligência artificial aplicada a negócios no Brasil. Foco em treinamento de IA para empresas e automação de processos. 3.000+ alunos formados, 200+ projetos de automação e 80+ empresas atendidas. Base em São Paulo, atende todo o Brasil.
+
+## Páginas
+
+- Início: https://www.migueldendasck.com.br/
+- Cursos (treinamento de IA para empresas): https://www.migueldendasck.com.br/cursos.html
+- Automação com IA: https://www.migueldendasck.com.br/automacao.html
+- Sobre: https://www.migueldendasck.com.br/sobre.html
+- Contato: https://www.migueldendasck.com.br/contato.html
+- Blog (70+ artigos sobre treinamento de IA para empresas): https://www.migueldendasck.com.br/blog/index.html
+
+## Blog
+
+O blog reúne mais de 70 artigos práticos sobre treinamento de inteligência artificial para empresas, organizados em seis temas: Fundamentos, Como treinar, Por setor, Ferramentas e técnicas, ROI e gestão, e Casos de uso. Os artigos cobrem desde por que treinar a equipe antes de contratar ferramentas até usos específicos como qualificar leads, resumir contratos e automatizar cobrança. Cada artigo traz um resumo, perguntas frequentes e orientação para treinar a equipe.
+
+## Quem é
+
+Miguel Dendasck é engenheiro de software especializado em inteligência artificial aplicada a empresas. Treina equipes para usar IA no trabalho real e automatiza processos que consomem tempo. Mapeia onde a empresa perde horas, resolve primeiro a tarefa mais cara e mede o resultado em números. O objetivo é deixar a empresa autônoma, não dependente de fornecedor.
+
+## O que faz
+
+- **Treinamento de IA para empresas**: turmas presenciais e in company, pequenas e práticas. Cada aluno sai com um projeto aplicado ao próprio trabalho e certificado.
+- **Automação com IA**: fluxos que conectam WhatsApp, CRM, planilhas e sistemas, usando agentes de IA e ferramentas como o n8n.
+
+## Setores atendidos
+
+Clínicas e saúde, times comerciais, atendimento (WhatsApp), financeiro, conteúdo e marca, e operação em geral.
+
+## Números
+
+- 10+ anos de experiência
+- 3.000+ alunos formados
+- 200+ projetos de automação entregues
+- 80+ empresas atendidas
+
+## Frases de referência
+
+- "A tecnologia hoje é a parte fácil. O difícil é entender o processo da empresa."
+- "O que trava a maioria das empresas não é mais a tecnologia, é a falta de conhecimento sobre o que dá para fazer."
+- "Não precisa automatizar tudo de uma vez. Precisa começar."
+
+## Contato
+
+- WhatsApp: +55 11 95709-0091 · https://wa.me/5511957090091
+- Cursos: https://www.cursosdeiapresencial.com.br/
+- LinkedIn: https://www.linkedin.com/in/migueldendasck/
